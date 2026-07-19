@@ -4,6 +4,7 @@
 
 A complete full-stack social media application — React frontend, Node.js/Express backend, PostgreSQL database.
 
+You can explore :   https://kholapata.vercel.app/   
 ## Features
 
 - **Auth** — Register/login with JWT, secure password hashing (bcrypt)
